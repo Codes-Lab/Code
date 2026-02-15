@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMB Photos</string>
+    <string name="server_address">Server Address (IP or hostname)</string>
+    <string name="share_name">Share Name</string>
+    <string name="remote_path">Remote Path (optional, e.g. Photos)</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="domain">Domain (optional)</string>
+    <string name="connect">Connect</string>
+    <string name="connecting">Connecting...</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="no_photos_found">No photos found in this location.</string>
+    <string name="loading">Loading...</string>
+    <string name="error_connection">Connection failed: %1$s</string>
+    <string name="error_loading">Failed to load photos: %1$s</string>
+    <string name="photo_count">%1$d photos</string>
+    <string name="guest_access">Connect as Guest</string>
+</resources>
